@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.user-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.user-header {
+    background: white;
+    padding: 0 30px;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo i {
+    font-size: 35px;
+    color: #667eea;
+    margin-right: 15px;
+}
+
+.logo-text h2 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 3px;
+}
+
+.logo-text p {
+    color: #666;
+    font-size: 14px;
+}
+
+.user-info-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+}
+
+.user-avatar {
+    font-size: 35px;
+    color: #667eea;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-details strong {
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.user-details span {
+    color: #666;
+    font-size: 14px;
+}
+
+.user-nav {
+    display: flex;
+    gap: 5px;
+}
+
+.user-nav a {
+    padding: 15px 25px;
+    color: #555;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.user-nav a i {
+    font-size: 18px;
+}
+
+.user-nav a:hover {
+    color: #667eea;
+    background: #f8f9fa;
+}
+
+.user-nav a.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+    font-weight: 500;
+}
+
+.logout-btn {
+    color: #e74c3c;
+    margin-left: 10px;
+}
+
+.logout-btn:hover {
+    background: #fee !important;
+}
+
+.user-main {
+    flex: 1;
+    padding: 30px;
+    background: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.alert {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-left: 5px solid;
+}
+
+.alert i {
+    font-size: 20px;
+}
+
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border-left-color: #28a745;
+}
+
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left-color: #dc3545;
+}
+
+
+.page-header {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.page-header h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.page-header h2 i {
+    color: #667eea;
+}
+
+.page-header p {
+    color: #666;
+}
+
+
+.buses-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.bus-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border: 2px solid #e9ecef;
+    transition: all 0.3s;
+}
+
+.bus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-color: #667eea;
+}
+
+.bus-info {
+    margin-bottom: 20px;
+}
+
+.info-item {
+    margin-bottom: 12px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-item i {
+    color: #667eea;
+    width: 20px;
+}
+
+.info-item b {
+    color: #333;
+    margin-right: 5px;
+}
+
+
+.booking-status {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+    border: 2px solid #ffc107;
+}
+
+.status-approved {
+    background: #d4edda;
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-block {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.btn i {
+    font-size: 16px;
+}
+
+
+.bookings-container {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.booking-item {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #667eea;
+}
+
+.booking-info {
+    margin-bottom: 20px;
+}
+
+.booking-info p {
+    margin-bottom: 10px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.booking-info p i {
+    color: #667eea;
+    width: 20px;
+}
+
+.booking-info p b {
+    color: #333;
+    margin-right: 5px;
+}
+
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.empty-state i {
+    font-size: 60px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.empty-state h3 {
+    color: #999;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.empty-state p {
+    color: #aaa;
+    max-width: 400px;
+    margin: 0 auto 25px;
+}
+
+
+.user-footer {
+    background: white;
+    padding: 20px 30px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    color: #666;
+    font-size: 14px;
+}
+
+.user-footer p {
+    margin-bottom: 5px;
+}
+
+
+@media (max-width: 992px) {
+    .user-header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+    }
+    
+    .user-info-section {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .user-nav {
+        width: 100%;
+        overflow-x: auto;
+        padding: 10px 0;
+        justify-content: center;
+    }
+    
+    .user-nav a {
+        padding: 12px 15px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .buses-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .user-main {
+        padding: 15px;
+    }
+    
+    .user-profile {
+        width: 100%;
+        justify-content: center;
+    }
+}

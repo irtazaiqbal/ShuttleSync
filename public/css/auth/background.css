@@ -1,0 +1,83 @@
+.background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e0e7ff 100%);
+}
+
+
+.route-line {
+    position: absolute;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(82, 61, 219, 0.3), transparent);
+  
+  
+}
+
+.route-line-1 {
+    width: 60%;
+    top: 25%;
+    left: 10%; 
+}
+
+.route-line-2 {
+    width: 70%;
+    top: 50%;
+    left: 5%;
+   
+}
+
+.route-line-3 {
+    width: 50%;
+    top: 75%;
+    left: 20%;
+  
+}
+
+
+.route-stop {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #4f46e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 8px;
+}
+
+.route-stop i {
+    font-size: 6px;
+}
+
+.stop-1 {
+    top: 24%;
+    left: 15%;
+}
+
+.stop-2 {
+    top: 24%;
+    left: 45%;
+}
+
+.stop-3 {
+    top: 49%;
+    left: 25%;
+}
+
+.stop-4 {
+    top: 49%;
+    left: 65%;
+}
+
+.stop-5 {
+    top: 74%;
+    left: 55%;
+}
+
